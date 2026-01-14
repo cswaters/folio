@@ -1,0 +1,221 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --text-primary: #111111;
+    --text-secondary: #454545;
+    --border-color: #cccccc;
+    --bg: #fffff8;
+    --accent: #a00000;
+    --font-body: 'Source Serif Pro', serif;
+    --font-heading: 'Playfair Display', serif;
+    --font-mono: 'Source Code Pro', monospace;
+}
+
+html {
+    font-size: 15px;
+}
+
+body {
+    font-family: var(--font-body);
+    background: var(--bg);
+    color: var(--text-primary);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 8rem 2rem 6rem;
+}
+
+/* Header */
+header {
+    margin-bottom: 4rem;
+}
+
+.photo-container {
+    float: right;
+    margin: 0 0 1.5rem 2.5rem;
+}
+
+.photo {
+    width: 140px;
+    height: auto;
+    filter: grayscale(100%);
+    opacity: 0.9;
+}
+
+h1 {
+    font-family: var(--font-heading);
+    font-size: 2.4rem;
+    font-weight: 400;
+    letter-spacing: 0.01em;
+    line-height: 1.15;
+    margin-bottom: 0.25rem;
+    color: var(--text-primary);
+}
+
+.position {
+    font-family: var(--font-body);
+    font-size: 1.1rem;
+    font-weight: 400;
+    font-style: italic;
+    color: var(--text-secondary);
+    margin-bottom: 1.5rem;
+    letter-spacing: 0.01em;
+}
+
+.contact {
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    line-height: 1.9;
+    letter-spacing: 0.02em;
+}
+
+.contact a {
+    color: var(--text-secondary);
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.15s ease;
+}
+
+.contact a:hover {
+    border-bottom-color: var(--text-secondary);
+}
+
+/* Sections */
+section {
+    margin-bottom: 3.5rem;
+    clear: both;
+}
+
+h2 {
+    font-family: var(--font-body);
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    color: var(--text-secondary);
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.about-text {
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: var(--text-primary);
+    font-weight: 400;
+    text-align: justify;
+    hyphens: auto;
+}
+
+/* Links / Works */
+.links {
+    list-style: none;
+}
+
+.link-item {
+    margin-bottom: 1.75rem;
+    padding-left: 0;
+}
+
+.link-item:last-child {
+    margin-bottom: 0;
+}
+
+.link-title {
+    font-family: var(--font-heading);
+    font-size: 1.15rem;
+    font-weight: 400;
+    margin-bottom: 0.2rem;
+    line-height: 1.4;
+}
+
+.link-title a {
+    color: var(--text-primary);
+    text-decoration: none;
+    border-bottom: 1px solid var(--border-color);
+    transition: border-color 0.15s ease, color 0.15s ease;
+}
+
+.link-title a:hover {
+    color: var(--accent);
+    border-bottom-color: var(--accent);
+}
+
+.link-description {
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+    font-weight: 400;
+    font-style: italic;
+    line-height: 1.6;
+}
+
+/* Footer */
+footer {
+    margin-top: 5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border-color);
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+    letter-spacing: 0.02em;
+}
+
+/* Error state */
+.error {
+    padding: 3rem 0;
+    text-align: left;
+}
+
+.error h2 {
+    text-transform: none;
+    font-size: 1.2rem;
+    border-bottom: none;
+    margin-bottom: 1rem;
+}
+
+.error code {
+    font-family: var(--font-mono);
+    font-size: 0.85rem;
+    background: rgba(0, 0, 0, 0.04);
+    padding: 0.15rem 0.4rem;
+    border-radius: 2px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    html {
+        font-size: 14px;
+    }
+
+    .container {
+        padding: 4rem 1.5rem 3rem;
+    }
+
+    .photo-container {
+        float: none;
+        margin: 0 0 1.5rem 0;
+    }
+
+    .photo {
+        width: 100px;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    .about-text {
+        text-align: left;
+        hyphens: none;
+    }
+}

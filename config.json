@@ -1,0 +1,59 @@
+{
+  "profile": {
+    "firstName": "John",
+    "lastName": "von Neumann",
+    "position": "Mathematician & Polymath",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/5/5e/JohnvonNeumann-LosAlamos.gif",
+    "bio": "I work on the mathematical foundations of quantum mechanics, game theory, and the architecture of digital computing. My interests span pure mathematics, theoretical physics, economics, and the emerging field of automatic computation. Currently developing the logical design of electronic computing instruments at the Institute for Advanced Study."
+  },
+  "contact": {
+    "email": "vonneumann@ias.edu",
+    "phone": null,
+    "location": "Princeton, New Jersey"
+  },
+  "links": [
+    {
+      "title": "Mathematical Foundations of Quantum Mechanics",
+      "url": "https://press.princeton.edu",
+      "description": "Rigorous Hilbert space formulation of quantum theory"
+    },
+    {
+      "title": "Theory of Games and Economic Behavior",
+      "url": "https://press.princeton.edu",
+      "description": "With Oskar Morgenstern — establishing the field of game theory"
+    },
+    {
+      "title": "First Draft of a Report on the EDVAC",
+      "url": "https://archive.org",
+      "description": "Logical architecture for stored-program computers"
+    },
+    {
+      "title": "Institute for Advanced Study",
+      "url": "https://ias.edu",
+      "description": "Electronic Computer Project"
+    }
+  ],
+  "theme": {
+    "colors": {
+      "textPrimary": "#111111",
+      "textSecondary": "#454545",
+      "borderColor": "#cccccc",
+      "background": "#fffff8",
+      "accent": "#a00000"
+    },
+    "fonts": {
+      "heading": {
+        "family": "Playfair Display",
+        "weights": [400, 500, 600]
+      },
+      "body": {
+        "family": "Source Serif Pro",
+        "weights": [300, 400, 600]
+      },
+      "mono": {
+        "family": "Source Code Pro",
+        "weights": [400]
+      }
+    }
+  }
+}
